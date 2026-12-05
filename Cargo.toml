@@ -20,7 +20,7 @@ rand = "0.8"
 winreg = "0.52"
 
 [profile.release]
-opt-level = "z"
+opt-level = 3
 lto = true
 strip = true
 

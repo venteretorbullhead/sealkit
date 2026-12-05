@@ -1,0 +1,16 @@
+﻿name: build
+on: [push, pull_request]
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo build --release
+      - run: cargo test --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sealkit
+          path: |
+            target/release/sealkit.dll
+            target/release/sealkit-cli.exe
