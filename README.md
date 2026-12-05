@@ -200,4 +200,4 @@ MIT. Commercial software, closed source, whatever you are shipping — it is fin
 ---
 
 **panel** — hosted key management, revocation, per-buyer issuance — is the paid part, and it
-is optional. Everything above works without it.
+is optional. [Buy it for $29](https://buy.polar.sh/polar_cl_PTeXORKLRNXy2LZa17zylqOkmdxpwOgGbQDoF4JA9yr). Everything above works without it.
